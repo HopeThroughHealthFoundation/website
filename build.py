@@ -272,9 +272,10 @@ trustees = [
     ("Wes Jones, MD", "Fayetteville, NC"),
     ("Tina Jones, JD", "Raleigh, NC"),
     ("Henry B. Perry, MD, PhD, MPH", "Durham, NC"),
+    ("Michelle Richter", None),
     ("Nathan Robison", "La Paz, Bolivia"),
 ]
-trustee_html = "\n".join(f"          <li>{n} <span>&middot; {r}</span></li>" for n, r in trustees)
+trustee_html = "\n".join(f"          <li>{n}" + (f" <span>&middot; {r}</span>" if r else "") + "</li>" for n, r in trustees)
 
 page("about.html", "About the Endowment",
      "History, governance and financial stewardship of the Hope through Health Endowment.",
