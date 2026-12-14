@@ -266,7 +266,6 @@ page("index.html", "Home",
 trustees = [
     ("Robert E. Fields III, JD", "Chair, Raleigh, NC"),
     ("Joyce Houser, PhD", "Vice Chair, Atlanta, GA"),
-    ("Brenda Booth, NP", "Fayetteville, NC"),
     ("Tom Cannon, MD", "Liaison to Impact Global Health Alliance, Winston-Salem, NC"),
     ("Andrew A. Herrera, CHW, MPH, MBA", "President, Chicago area"),
     ("Wes Jones, MD", "Fayetteville, NC"),
