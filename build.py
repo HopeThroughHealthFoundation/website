@@ -556,16 +556,18 @@ page("leave-a-legacy.html", "Leave a Legacy",
 
 # ---------------- Named Funds ----------------
 funds = [
-    "The Frank Houser Memorial Fund",
-    "The Bonnie Jones Memorial Fund",
-    "The Florrie Mercer Memorial Fund",
-    "The Henry B. and Lillie Perry, Jr. Endowment Fund",
-    "The Lynne Randall Memorial Fund",
-    "The Rev. O.L. and Clara Brown Endowment Fund",
-    "The Gladys and David Shanklin Fund",
-    "The John Wyon Fund",
+    ("The Frank Houser Memorial Fund", "Frank Houser, MD (1941 to 2008), was a pediatrician and public health leader who served as Georgia's Director of Public Health. He joined the Board in 1985 and served more than 20 years, 12 of them as Chair. His wife Joyce carries on his legacy as Vice Chair of the Foundation's Board of Trustees."),
+    ("The Bonnie Jones Memorial Fund", "Bonnie Jones (1932 to 2020) first came to Bolivia in 1983, then moved to Lake Junaluska to work as a full-time volunteer. She was the first Chair of the Board, led work teams and study tours, and built the network of church support that still sustains this work."),
+    ("The Florrie Mercer Memorial Fund", None),
+    ("The Henry B. and Lillie Perry, Jr. Endowment Fund", "Dr. H.B. Perry, a Greensboro obstetrician, and his wife Lillie were the parents of founder Dr. Henry B. Perry III. Their faith and their belief that medical care should reach everyone set their son on his path in global health."),
+    ("The Lynne Randall Memorial Fund", "Lynne Randall (1950 to 2020) joined her first Bolivia mission trip in 1989 and went on to lead six work teams from Christ United Methodist Church in Plano, Texas. She served on the Board from 1992 to 2001, including three years as Chair."),
+    ("The Rev. O.L. and Clara Brown Endowment Fund", "Rev. O.L. and Clara Brown served United Methodist congregations in western North Carolina from 1924 to 1962. Their grandson, Dr. Henry Perry, established this fund in 1996 with his mother and his aunt to honor their lives of service."),
+    ("The Gladys and David Shanklin Fund", None),
+    ("The John Wyon Fund", "John Wyon (1918 to 2004) was one of the founders and the intellectual architect of the census-based, impact-oriented (CBIO) approach. A Harvard School of Public Health professor, he spent two summers helping launch the first program in Carabuco, Bolivia, where staff called him \"Tata Illampu,\" after the mountain that overlooks the Altiplano."),
 ]
-fund_html = "\n".join(f"          <li>{f}</li>" for f in funds)
+fund_html = "\n".join(
+    f"          <li><h3>{n}</h3>" + (f"<p>{t}</p>" if t else "") + "</li>" for n, t in funds
+)
 
 page("named-funds.html", "Named Funds",
      "Named funds in the Hope through Health Endowment honor the people whose commitment built this work.",

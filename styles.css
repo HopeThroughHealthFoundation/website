@@ -284,3 +284,7 @@ dl.facts dd { margin:0; }
   table.levels td:nth-child(3)::before { content:"Per year: "; color: var(--muted); }
   table.levels td:nth-child(4)::before { content:"Distribution: "; color: var(--muted); grid-column: 1/-1; }
 }
+
+.fund-list li h3 { font-family: var(--serif); font-size: 1.2rem; margin: 0; }
+.fund-list li p { font-family: var(--sans); font-size: 1.05rem; color: var(--muted); margin: 8px 0 0; }
+.fund-list { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
