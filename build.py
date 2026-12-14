@@ -21,7 +21,8 @@ SITE = {
     "endowment_value": 4_000_000,
     "endowment_value_label": "$4 million+",
     "figures_as_of": "November 30, 2026",
-    "campaign_goal": 5_000_000,
+    "campaign_goal": 25_000_000,
+    "match_threshold": 5_000_000,
     "match_remaining_label": "About $500,000",
     "gifts_needed_label": "About $500,000",
     "donor_count_label": "115+",
@@ -147,23 +148,25 @@ def next_step(heading, text, primary, secondary=None):
 
 
 pct = round(S["endowment_value"] / S["campaign_goal"] * 100)
+match_pct = round(S["match_threshold"] / S["campaign_goal"] * 100)
 MATCH = f"""
     <section class="band-green" id="match">
       <div class="wrap">
         <div class="match">
           <div>
-            <h2>Help us build a $5 million endowment.</h2>
-            <p>Your gift can go twice as far. New gifts to the endowment are matched dollar for dollar until the endowment reaches $5 million.</p>
+            <h2>Help us build a $25 million endowment.</h2>
+            <p>Your gift can go twice as far. New gifts to the endowment are matched dollar for dollar until the endowment reaches $5 million, the first milestone toward our $25 million goal.</p>
           </div>
           <a class="btn btn-light" href="ways-to-give.html">Double your impact</a>
         </div>
-        <div class="progress" role="img" aria-label="Endowment at {pct} percent of the $5 million goal">
+        <div class="progress" role="img" aria-label="Endowment at {pct} percent of the $25 million goal; matching ends at $5 million">
           <div class="bar" style="width:{pct}%"></div>
+          <div class="tick" style="left:{match_pct}%"></div>
         </div>
         <div class="progress-legend">
-          <span><strong>{S['endowment_value_label']}</strong> raised</span>
-          <span><strong>{S['match_remaining_label']}</strong> in matching funds remaining</span>
-          <span><strong>{S['gifts_needed_label']}</strong> in new gifts reaches the goal, with the match</span>
+          <span><strong>{S['endowment_value_label']}</strong> raised so far</span>
+          <span><strong>$5 million</strong> milestone: {S['match_remaining_label'].lower()} in matching funds remaining</span>
+          <span><strong>$25 million</strong> goal</span>
         </div>
         <p class="asof">Figures as of {S['figures_as_of']}. <a href="questions.html#match">Which gifts are matched?</a></p>
       </div>
