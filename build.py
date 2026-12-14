@@ -525,7 +525,7 @@ page("leave-a-legacy.html", "Leave a Legacy",
             <li><strong>Life insurance</strong>Name the Foundation as a beneficiary of a policy.</li>
           </ul>
         </div>
-        <div class="split-media"><img src="images/mother-and-child.jpg" alt="A mother in Guatemala carrying her young child on her back" width="815" height="687"></div>
+        <div class="split-media"><img src="images/mother-and-child.jpg" alt="A mother in Guatemala carrying her young child on her back" width="687" height="815"></div>
       </div>
     </section>
 
