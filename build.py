@@ -272,7 +272,7 @@ trustees = [
     ("Wes Jones, MD", "Fayetteville, NC"),
     ("Tina Jones, JD", "Raleigh, NC"),
     ("Henry B. Perry, MD, PhD, MPH", "Durham, NC"),
-    ("Michelle Richter", None),
+    ("Michelle Richter, RQAP-GCP", "Raleigh, NC"),
     ("Nathan Robison", "La Paz, Bolivia"),
 ]
 trustee_html = "\n".join(f"          <li>{n}" + (f" <span>&middot; {r}</span>" if r else "") + "</li>" for n, r in trustees)
