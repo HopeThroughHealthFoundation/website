@@ -19,7 +19,7 @@ SITE = {
     "domain": "https://hopethroughhealthfoundation.org",
     # Figures
     "endowment_value": 4_000_000,
-    "endowment_value_label": "About $4 million",
+    "endowment_value_label": "$4 million+",
     "figures_as_of": "November 30, 2026",
     "campaign_goal": 5_000_000,
     "match_remaining_label": "About $500,000",
