@@ -239,9 +239,9 @@ page("index.html", "Home",
       <div class="wrap">
         <h2>How an endowment works</h2>
         <ol class="steps">
-          <li><strong>You make a gift.</strong><span>Any size, today or through your estate.</span></li>
-          <li><strong>Your gift is invested for the long term.</strong><span>A Board of Trustees oversees the fund and reviews its investment policy each year.</span></li>
-          <li><strong>Each year, a portion supports the mission.</strong><span>Distributions fund life-saving work, and the rest stays invested to grow.</span></li>
+          <li><strong>You make a gift.</strong><span>Any size, today, over several years or through your estate.</span></li>
+          <li><strong>Your gift is invested for the long term.</strong><span>Our Board of Trustees oversees the fund and reviews its investment policy each year.</span></li>
+          <li><strong>Each year, a portion supports the mission.</strong><span>Distributions fund life-saving work, and the balance remains invested to grow.</span></li>
         </ol>
         <p><a href="about.html#stewardship">How the endowment is managed</a></p>
       </div>
@@ -252,7 +252,7 @@ page("index.html", "Home",
         <h2>Three ways to create a legacy</h2>
         <div class="cards">
           <a class="card link-card" href="ways-to-give.html"><h3>Make an endowment gift</h3><p>Every gift becomes part of a permanent fund, and new gifts are matched today.</p><span class="more">Explore ways to give</span></a>
-          <a class="card link-card" href="named-funds.html"><h3>Establish a named fund</h3><p>Honor a person, a family or a lifetime of service with a commitment of {S['named_fund_minimum_label']} or more.</p><span class="more">Establish a named fund</span></a>
+          <a class="card link-card" href="named-funds.html"><h3>Establish a named fund</h3><p>Honor an individual, a family or a lifetime of service with a commitment of {S['named_fund_minimum_label']} or more.</p><span class="more">Establish a named fund</span></a>
           <a class="card link-card" href="leave-a-legacy.html"><h3>Include us in your estate plans</h3><p>A gift through your will, trust or retirement account can continue your generosity for generations.</p><span class="more">Leave a legacy</span></a>
         </div>
       </div>
@@ -284,7 +284,7 @@ page("about.html", "About the Endowment",
      f"""
     <section class="band-blue page-head">
       <div class="wrap">
-        <h1>About the Endowment</h1>
+        <h1>About the Hope through Health Endowment</h1>
         <p>A permanent fund that keeps community health care going for mothers and children, in good economic times and in bad.</p>
       </div>
     </section>
@@ -293,8 +293,8 @@ page("about.html", "About the Endowment",
       <div class="wrap split">
         <div>
           <h2>Our story</h2>
-          <p>Impact Global Health Alliance began in {S['igha_founded']}, working with local partners in some of the world's most remote communities. Over four decades, programs in Bolivia, Guatemala, Haiti, Mexico, Sierra Leone, Liberia and Kenya showed what community-led health care can do.</p>
-          <p>That record also showed a weakness: depending on project grants made it hard to respond quickly to what communities needed. In {S['founded_endowment']}, supporters began the Hope through Health Endowment with honorary and memorial gifts, so the work would never depend on the next grant. Today the endowment is held by the {S['legal_name']}, an independent nonprofit, and more than 115 donors have given to it.</p>
+          <p>Impact Global Health Alliance began in {S['igha_founded']} as Andean Rural Health Care, working with local partners in some of the world's most remote communities. Over four decades, programs in Bolivia, Guatemala, Haiti, Mexico, Sierra Leone, Liberia and Kenya demonstrated what community-led health care can do.</p>
+          <p>That record also showed a weakness: depending on project grants made it hard to respond quickly to what communities needed. In {S['founded_endowment']}, supporters began the Hope through Health Endowment with gifts in honor and memory, so the work would never depend on the next grant. Today the endowment is held by the {S['legal_name']}, an independent nonprofit, funded thus far by more than 115 donors.</p>
         </div>
         <div class="split-media"><img src="images/mothers-newborns.jpg" alt="Two mothers holding their newborn babies" width="664" height="504"></div>
       </div>
@@ -304,7 +304,7 @@ page("about.html", "About the Endowment",
       <div class="wrap">
         <h2>Two organizations, one mission</h2>
         <div class="two-up">
-          <div class="card"><h3>Impact Global Health Alliance</h3><p class="tag">Improving lives today.</p><p>Runs current community health programs with local partners and funds immediate needs and operations.</p><p><a href="{S['igha_url']}">Visit Impact Global Health Alliance</a></p></div>
+          <div class="card"><h3>Impact Global Health Alliance</h3><p class="tag">Improving lives today.</p><p>Funds and helps sustain community health programs run with local partners, and provides for immediate needs and operations.</p><p><a href="{S['igha_url']}">Visit Impact Global Health Alliance</a></p></div>
           <div class="card"><h3>Hope through Health Foundation</h3><p class="tag">Sustaining that work for generations.</p><p>Builds permanent financial resources through endowment gifts, named funds and estate gifts. Its income is used only to support Impact Global Health Alliance's mission.</p></div>
         </div>
         <p class="lead-line">Make a difference today. Build a legacy for tomorrow.</p>
@@ -314,8 +314,8 @@ page("about.html", "About the Endowment",
     <section id="stewardship">
       <div class="wrap narrow">
         <h2>Financial stewardship</h2>
-        <p>The {S['legal_name']} is an independent 501(c)(3) nonprofit (EIN {S['ein']}) governed by a Board of Trustees. The Trustees set the asset allocation and investment policy and review them at least once a year, with reference to practices at similar charitable foundations.</p>
-        <p>Each year, a portion of the endowment is distributed to support the mission. Limits on spending are designed to protect the fund's long-term value, so the endowment can keep supporting the work in future generations. Like any invested fund, its value rises and falls with the markets.</p>
+        <p>The {S['legal_name']} is an independent 501(c)(3) nonprofit (EIN {S['ein']}) governed by a Board of Trustees. The Trustees set the asset allocation and investment policy and review them annually, with reference to practices at similar charitable foundations.</p>
+        <p>Each year, a portion of the endowment is distributed to support the mission. Limits on spending are designed to protect the fund's long-term value, so the endowment can keep supporting the work in future generations. As with any invested fund, its value rises and falls with the markets.</p>
       </div>
     </section>
 
@@ -331,12 +331,13 @@ page("about.html", "About the Endowment",
     <section id="documents">
       <div class="wrap narrow">
         <h2>Financial documents</h2>
-        <p>The Foundation's IRS Form 990 filings are public. Audited financial statements and policy summaries are available on request.</p>
+        <p>The Hope through Health Foundation's IRS Form 990 filings are public. Audited financial statements and policy summaries are available on request.</p>
         <ul class="doc-list">
           <li><a href="https://projects.propublica.org/nonprofits/organizations/844115598">Hope through Health Foundation Form 990 filings</a> <span>(via ProPublica Nonprofit Explorer)</span></li>
           <li><a href="contact.html">Request audited financial statements or policy summaries</a></li>
         </ul>
-        <p class="note">These are Foundation documents. Impact Global Health Alliance publishes its own reports on its website.</p>
+        <p class="note">These are Foundation documents.</p>
+        <p class="note">Impact Global Health Alliance publishes its own reports on its website.</p>
       </div>
     </section>
 {next_step("Questions about how the endowment works?", "We are glad to talk with you or your advisors.", ("contact.html", "Speak with our President"), ("questions.html", "Read common questions"))}
@@ -370,7 +371,7 @@ page("our-impact.html", "Our Impact",
       <div class="wrap">
         <h2>The endowment's support</h2>
         <div class="stats">
-          <div class="stat"><strong>{S['endowment_value_label']}</strong><span>endowment value</span></div>
+          <div class="stat"><strong>{S['endowment_value_label']}</strong><span>current endowment value</span></div>
           <div class="stat"><strong>{S['cumulative_distributions_label']}</strong><span>distributed to date</span></div>
           <div class="stat"><strong>{S['donor_count_label']}</strong><span>donors</span></div>
           <div class="stat"><strong>{S['named_fund_count']}</strong><span>named funds</span></div>
@@ -382,7 +383,7 @@ page("our-impact.html", "Our Impact",
     <section class="band-tint">
       <div class="wrap">
         <h2>Program results</h2>
-        <p class="narrow">Impact Global Health Alliance's partners use CBIO+: a door-to-door census so every mother and child is known by name, regular home visits that record every pregnancy, birth and death, and Care Groups of volunteer mothers who carry health lessons to their neighbors. Because the programs count births and deaths themselves, the results are measured, not projected.</p>
+        <p class="narrow">Impact Global Health Alliance partners use CBIO+: a door-to-door census so every mother and child is known by name, regular home visits that record every pregnancy, birth and death, and Care Groups of volunteer mothers who carry health lessons to their neighbors. Because the programs count births and deaths themselves, the results are measured, not projected.</p>
         <div class="outcomes">
 {outcome_cards()}
           <div class="outcome"><strong>70%</strong><span class="what">of women deliver in a health facility, vs. 30% elsewhere</span><span class="where">Partner communities, Huehuetenango, Guatemala</span><span class="src">Source: Stollak et al., Global Health: Science and Practice, 2016</span></div>
@@ -559,12 +560,12 @@ page("leave-a-legacy.html", "Leave a Legacy",
 
 # ---------------- Named Funds ----------------
 funds = [
-    ("The Frank Houser Memorial Fund", "Frank Houser, MD (1941 to 2008), was a pediatrician and public health leader who served as Georgia's Director of Public Health. He joined the Board in 1985 and served more than 20 years, 12 of them as Chair. His wife Joyce carries on his legacy as Vice Chair of the Foundation's Board of Trustees."),
-    ("The Bonnie Jones Memorial Fund", "Bonnie Jones (1932 to 2020) first came to Bolivia in 1983, then moved to Lake Junaluska to work as a full-time volunteer. She was the first Chair of the Board, led work teams and study tours, and built the network of church support that still sustains this work."),
+    ("The Frank Houser Memorial Fund", "Frank Houser, MD (1941–2008), was a pediatrician and public health leader who served as Georgia's Director of Public Health. He joined the Board in 1985 and served more than 20 years, 12 of them as Chair. His wife Joyce carries on his legacy as Vice Chair of the Foundation's Board of Trustees."),
+    ("The Bonnie Jones Memorial Fund", "Bonnie Jones (1932–2020) first came to Bolivia in 1983, then moved to Lake Junaluska to work as a full-time volunteer. The wife of Dr. Jameson Jones, United Methodist minister and late Dean of Duke Divinity School, she was the first Chair of the Board, led work teams and study tours, and built the network of church support that sustains this work."),
     ("The Florrie Mercer Memorial Fund", None),
     ("The Henry B. and Lillie Perry, Jr. Endowment Fund", "Dr. H.B. Perry, a Greensboro obstetrician, and his wife Lillie were the parents of founder Dr. Henry B. Perry III. Their faith and their belief that medical care should reach everyone set their son on his path in global health."),
-    ("The Lynne Randall Memorial Fund", "Lynne Randall (1950 to 2020) joined her first Bolivia mission trip in 1989 and went on to lead six work teams from Christ United Methodist Church in Plano, Texas. She served on the Board from 1992 to 2001, including three years as Chair."),
-    ("The Rev. O.L. and Clara Brown Endowment Fund", "Rev. O.L. and Clara Brown served United Methodist congregations in western North Carolina from 1924 to 1962. Their grandson, Dr. Henry Perry, established this fund in 1996 with his mother and his aunt to honor their lives of service."),
+    ("The Lynne Randall Memorial Fund", "Lynne Randall (1950–2020) joined her first Bolivia mission trip in 1989 and went on to lead six work teams from Christ United Methodist Church in Plano, Texas. She served on the Board from 1992 to 2001, including three years as Chair."),
+    ("The Rev. O.L. and Clara Brown Endowment Fund", "The Browns served Methodist congregations in the Western North Carolina Conference from 1924 to 1962. Their grandson, Dr. Henry Perry, established this fund in 1996 with his mother and his aunt to honor their lives of service."),
     ("The Gladys and David Shanklin Fund", None),
     ("The John Wyon Fund", "John Wyon (1918 to 2004) was one of the founders and the intellectual architect of the census-based, impact-oriented (CBIO) approach. A Harvard School of Public Health professor, he spent two summers helping launch the first program in Carabuco, Bolivia, where staff called him \"Tata Illampu,\" after the mountain that overlooks the Altiplano."),
 ]
@@ -578,7 +579,7 @@ page("named-funds.html", "Named Funds",
     <section class="band-blue page-head">
       <div class="wrap">
         <h1>Legacies that live on</h1>
-        <p>Every named fund tells a story. Some honor a lifetime of service. Others celebrate a family's shared values or remember a loved one whose compassion still inspires. Together, they create permanent support for mothers and children around the world.</p>
+        <p>Every named fund tells a story. Some honor a lifetime of service. Others celebrate the shared values of a family or remember a loved one whose compassion still inspires. Together, they create permanent support for mothers and children around the world.</p>
       </div>
     </section>
 
@@ -595,11 +596,11 @@ page("named-funds.html", "Named Funds",
         <div class="split-media"><img src="images/community-meeting.jpg" alt="A community gathering under a thatched shelter with mothers and children" width="925" height="697"></div>
         <div>
           <h2>Establish a named fund</h2>
-          <p>A named fund can be established with a commitment of {S['named_fund_minimum_label']} or more, payable over up to five years. That is $10,000 a year for five years. A fund can honor a person, a family, a loved one, an organization or a lifetime of service. Family and friends can add to a fund over time.</p>
+          <p>A named endowment fund may be established with a commitment of {S['named_fund_minimum_label']} or more, payable over up to five years. A fund can honor a person, a family, a loved one, an organization or a lifetime of service. Family and friends are encouraged to add to a fund over time.</p>
           <ol class="steps compact">
             <li><strong>Discuss your vision.</strong></li>
-            <li><strong>Establish the fund through a gift agreement.</strong></li>
-            <li><strong>Receive a short report each year</strong> on your fund and the mission it supports.</li>
+            <li><strong>Establish the fund through a contribution and gift agreement.</strong></li>
+            <li><strong>Receive a brief report each year</strong> on your fund and the mission it supports.</li>
           </ol>
           <p><a class="btn" href="{CONVERSATION}">Discuss establishing a named fund</a></p>
           <p><a href="ways-to-give.html#levels">See the giving levels</a></p>
@@ -611,15 +612,15 @@ page("named-funds.html", "Named Funds",
 # ---------------- Questions ----------------
 qs = [
     ("what", "What is an endowment?", "A fund that is invested to preserve its value over time, with a portion of its value used each year to support a charitable mission."),
-    ("why", "Why was the Foundation established?", "Depending on project grants made it hard for Impact Global Health Alliance to respond quickly to community needs. The endowment provides a dependable, permanent source of support."),
-    ("different", "How is the Foundation different from Impact Global Health Alliance?", f"The {S['legal_name']} is a separate 501(c)(3) nonprofit with its own Board of Trustees. It holds the endowment, and its income is used only to support Impact Global Health Alliance's mission. Impact Global Health Alliance runs the programs."),
-    ("both", "Can I give to both Impact Global Health Alliance and the endowment?", "Yes. Many donors do both: a gift to Impact Global Health Alliance supports the work today, and an endowment gift sustains it for generations. You can also split a gift between the endowment and Mom-a-Thon. Just tell us how to divide it."),
+    ("why", "Why was the Foundation established?", "Depending on project grants made it difficult for Impact Global Health Alliance to respond quickly to community needs. The endowment provides a dependable, permanent source of support."),
+    ("different", "How is the Foundation different from Impact Global Health Alliance?", f"The {S['legal_name']} is a separate 501(c)(3) nonprofit with its own Board of Trustees. It holds the endowment, and its income is used only to support the mission and programs of Impact Global Health Alliance."),
+    ("both", "May I give to both Impact Global Health Alliance and the endowment?", "Yes. Many donors do both: a gift to Impact Global Health Alliance supports the work today, and an endowment gift sustains it for generations. You may also split a gift between the endowment and our annual Mom-a-Thon. Just tell us how to divide it."),
     ("managed", "How are the investments managed?", "The Board of Trustees oversees the investments. The asset allocation and investment policy are reviewed at least once a year."),
     ("spent", "How much is distributed each year?", "A portion of the fund's value is distributed each year, with limits designed to protect its long-term value. The limits are reviewed at least once a year."),
     ("match", "Which gifts are matched?", "New gifts to the endowment are matched dollar for dollar until the endowment reaches $5 million."),
     ("minimum", "What does it take to establish a named fund?", f"A commitment of {S['named_fund_minimum_label']} or more, which can be paid over up to five years."),
     ("family", "Can family members add to an existing named fund?", "Yes. Several named funds have been built by many family members and friends over time."),
-    ("updates", "How will I hear about my gift's impact?", "Named fund donors receive a short report each year on the fund's growth and the work it supports. All donors receive updates on the endowment and Impact Global Health Alliance's programs."),
+    ("updates", "How will I learn about the impact of my gift?", "Named fund donors receive a brief report each year on the fund's growth and the work it supports. All donors receive updates on the endowment and the programs of Impact Global Health Alliance."),
     ("tax", "Is my gift tax-deductible?", f"Yes, to the extent allowed by law. The Foundation's EIN is {S['ein']}. Online gifts made through Impact Global Health Alliance are receipted by Impact Global Health Alliance."),
 ]
 q_html = "\n".join(f"""        <details id="{i}"><summary>{q}</summary><p>{a}</p></details>""" for i, q, a in qs)
@@ -637,7 +638,7 @@ page("questions.html", "Questions",
     <section>
       <div class="wrap narrow">
 {q_html}
-        <p style="margin-top:32px">Have another question? <a href="contact.html">We are glad to help.</a></p>
+        <p style="margin-top:32px">Do you have additional questions? <a href="contact.html">We are glad to help.</a></p>
       </div>
     </section>
 """)
@@ -649,7 +650,7 @@ page("contact.html", "Contact",
     <section class="band-blue page-head">
       <div class="wrap">
         <h1>Let's talk</h1>
-        <p>Whether you are considering your first endowment gift, establishing a named fund for your family or including the Foundation in your estate plans, we welcome the chance to speak with you.</p>
+        <p>Whether you are considering your first endowment gift, establishing a named fund honoring your family or including the Foundation in your estate plans, we welcome the opportunity to speak with you.</p>
       </div>
     </section>
 
@@ -658,7 +659,7 @@ page("contact.html", "Contact",
         <div>
           <h3>Speak with our President</h3>
           <p><strong>{S['president']}</strong><br>President, {S['legal_name']}<br>Executive Director, Impact Global Health Alliance<br><a href="mailto:{S['email']}">{S['email']}</a></p>
-          <p>We are happy to work with you and your financial or legal advisors to find an approach that fits your charitable goals.</p>
+          <p>We are happy to work with you and your financial or legal advisors to discern an approach that best fits your charitable goals.</p>
           <p><a class="btn" href="{CONVERSATION}">Request a confidential conversation</a></p>
         </div>
         <div>
