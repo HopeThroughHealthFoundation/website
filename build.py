@@ -251,7 +251,7 @@ page("index.html", "Home",
       <div class="wrap">
         <h2>Three ways to create a legacy</h2>
         <div class="cards">
-          <a class="card link-card" href="ways-to-give.html"><h3>Make an endowment gift</h3><p>Every gift becomes part of a permanent fund, and new gifts are matched today.</p><span class="more">Explore ways to give</span></a>
+          <a class="card link-card" href="ways-to-give.html"><h3>Make an endowment gift</h3><p>Every gift becomes part of a permanent fund, and new gifts are matched immediately.</p><span class="more">Explore ways to give</span></a>
           <a class="card link-card" href="named-funds.html"><h3>Establish a named fund</h3><p>Honor an individual, a family or a lifetime of service with a commitment of {S['named_fund_minimum_label']} or more.</p><span class="more">Establish a named fund</span></a>
           <a class="card link-card" href="leave-a-legacy.html"><h3>Include us in your estate plans</h3><p>A gift through your will, trust or retirement account can continue your generosity for generations.</p><span class="more">Leave a legacy</span></a>
         </div>
@@ -417,7 +417,7 @@ page("our-impact.html", "Our Impact",
         </div>
       </div>
     </section>
-{next_step("Help sustain this work for generations.", "Every endowment gift is matched today, and keeps working permanently.", ("ways-to-give.html", "Give to the endowment"), ("contact.html", "Discuss your philanthropic goals"))}
+{next_step("Help sustain this work for generations.", "New endowment gifts are matched immediately and keep working permanently.", ("ways-to-give.html", "Give to the endowment"), ("contact.html", "Discuss your philanthropic goals"))}
 """)
 
 # ---------------- Ways to Give ----------------
@@ -562,7 +562,7 @@ page("leave-a-legacy.html", "Leave a Legacy",
 funds = [
     ("The Frank Houser Memorial Fund", "Frank Houser, MD (1941–2008), was a pediatrician and public health leader who served as Georgia's Director of Public Health. He joined the Board in 1985 and served more than 20 years, 12 of them as Chair. His wife Joyce carries on his legacy as Vice Chair of the Foundation's Board of Trustees."),
     ("The Bonnie Jones Memorial Fund", "Bonnie Jones (1932–2020) first came to Bolivia in 1983, then moved to Lake Junaluska to work as a full-time volunteer. The wife of Dr. Jameson Jones, United Methodist minister and late Dean of Duke Divinity School, she was the first Chair of the Board, led work teams and study tours, and built the network of church support that sustains this work."),
-    ("The Florrie Mercer Memorial Fund", None),
+    ("The Florrie Mercer Memorial Fund", "Florrie Mercer was a registered nurse and longtime youth leader, and the wife of the Rev. Charles Mercer, a longtime pastor and administrator in the North Carolina Conference of the United Methodist Church. She served our organization energetically in a variety of capacities."),
     ("The Henry B. and Lillie Perry, Jr. Endowment Fund", "Dr. H.B. Perry, a Greensboro obstetrician, and his wife Lillie were the parents of founder Dr. Henry B. Perry III. Their faith and their belief that medical care should reach everyone set their son on his path in global health."),
     ("The Lynne Randall Memorial Fund", "Lynne Randall (1950–2020) joined her first Bolivia mission trip in 1989 and went on to lead six work teams from Christ United Methodist Church in Plano, Texas. She served on the Board from 1992 to 2001, including three years as Chair."),
     ("The Rev. O.L. and Clara Brown Endowment Fund", "The Browns served Methodist congregations in the Western North Carolina Conference from 1924 to 1962. Their grandson, Dr. Henry Perry, established this fund in 1996 with his mother and his aunt to honor their lives of service."),
